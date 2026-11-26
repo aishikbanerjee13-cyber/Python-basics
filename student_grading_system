@@ -1,0 +1,33 @@
+first_Student=int(input("Enter the marks of first student: "))
+second_Student=int(input("Enter the marks of second student: "))
+third_Student=int(input("Enter the marks of third student: "))
+fourth_Student=int(input("Enter the marks of fourth student: "))
+fifth_Student=int(input("Enter the marks of fifth student: "))
+total=first_Student+second_Student+third_Student+fourth_Student+fifth_Student
+print("Total marks: ", total)
+if first_Student<0 or first_Student>100 or second_Student<0 or second_Student>100 or third_Student<0 or third_Student>100 or fourth_Student<0 or fourth_Student>100 or fifth_Student<0 or fifth_Student>100:
+    print("Invalid marks entered. Please enter marks between 0 and 100.")
+else:
+    percentage=total/5
+
+if percentage<100 and percentage>=90:
+    print("Grade: A+")
+    print("Results: Passed")   
+elif percentage<89 and percentage>=80:
+    print("Grade: A")
+    print("Results: Passed")
+elif percentage<79 and percentage>=70:
+    print("Grade: B")
+    print("Results: Passed")
+elif percentage<69 and percentage>=60:
+    print("Grade: C")
+    print("Results: Passed")
+elif percentage<59 and percentage>=50:
+    print("Grade: E")
+    print("Results: Failed")
+else:
+    print("Grade: F, Student has failed.")
+
+# print("Total marks: ", total)
+# print("Percentage: ", percentage)
+# print("Grade: ", end="")
